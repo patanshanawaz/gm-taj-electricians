@@ -1,0 +1,856 @@
+/* ============================================================
+   GM TAJ ELECTRICIANS – CUSTOM STYLESHEET
+   Color Palette:
+     Primary Blue  : #0d3b8e
+     Accent Yellow : #ffc107
+     Dark Navy     : #0b1f4b
+     Light BG      : #f4f7ff
+   ============================================================ */
+
+/* ─── Google Font Import ──────────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+/* ─── CSS Custom Properties ───────────────────────────────── */
+:root {
+  --primary:        #0d3b8e;
+  --primary-dark:   #092c6e;
+  --primary-light:  #e8eeff;
+  --accent:         #ffc107;
+  --accent-dark:    #e6a800;
+  --success:        #25d366;
+  --dark-navy:      #0b1f4b;
+  --text-dark:      #1a1a2e;
+  --text-muted:     #6c757d;
+  --bg-light:       #f4f7ff;
+  --border-light:   #e0e7ff;
+  --card-radius:    16px;
+  --section-pad:    90px 0;
+  --transition:     0.3s ease;
+  --shadow-sm:      0 4px 15px rgba(13, 59, 142, 0.08);
+  --shadow-md:      0 8px 30px rgba(13, 59, 142, 0.14);
+  --shadow-lg:      0 16px 48px rgba(13, 59, 142, 0.18);
+}
+
+/* ─── Global Reset & Base ────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-dark);
+  background-color: #fff;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: var(--primary); border-radius: 3px; }
+
+/* ─── Utility: Soft Backgrounds ──────────────────────────── */
+.bg-primary-soft  { background-color: #e8eeff !important; }
+.bg-warning-soft  { background-color: #fff8e1 !important; }
+.bg-success-soft  { background-color: #e6f9f0 !important; }
+.bg-info-soft     { background-color: #e0f7fa !important; }
+.bg-danger-soft   { background-color: #ffeaea !important; }
+.bg-purple-soft   { background-color: #f0e6ff !important; }
+.text-purple      { color: #7c3aed !important; }
+
+/* ─── Section Shared Styles ─────────────────────────────── */
+.section-pad {
+  padding: var(--section-pad);
+}
+
+.section-header {
+  max-width: 620px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-tag {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 30px;
+  margin-bottom: 12px;
+}
+
+.section-tag-light {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.section-title {
+  font-size: clamp(1.6rem, 3.5vw, 2.3rem);
+  font-weight: 800;
+  color: var(--text-dark);
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.section-subtitle {
+  font-size: 1rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ─── NAVBAR ────────────────────────────────────────────── */
+.gm-navbar {
+  background-color: var(--dark-navy);
+  padding: 14px 0;
+  transition: box-shadow var(--transition), background-color var(--transition);
+  z-index: 1050;
+}
+
+.gm-navbar.scrolled {
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+  background-color: var(--primary-dark);
+}
+
+.brand-bolt {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--accent);
+  color: var(--dark-navy);
+  border-radius: 9px;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: 0.3px;
+}
+
+.gm-navbar .nav-link {
+  font-weight: 500;
+  font-size: 0.93rem;
+  color: rgba(255,255,255,0.85) !important;
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: color var(--transition), background var(--transition);
+}
+
+.gm-navbar .nav-link:hover,
+.gm-navbar .nav-link.active {
+  color: #fff !important;
+  background: rgba(255,255,255,0.1);
+}
+
+/* ─── HERO SECTION ───────────────────────────────────────── */
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--dark-navy) 0%, var(--primary) 55%, #1a56cc 100%);
+  overflow: hidden;
+  padding: 100px 0 80px;
+}
+
+/* Animated background shapes */
+.hero-bg-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.07;
+  background: #fff;
+  animation: floatShape 8s ease-in-out infinite;
+}
+
+.shape-1 {
+  width: 500px;
+  height: 500px;
+  top: -150px;
+  right: -150px;
+  animation-delay: 0s;
+}
+
+.shape-2 {
+  width: 300px;
+  height: 300px;
+  bottom: -100px;
+  left: -100px;
+  animation-delay: 3s;
+}
+
+.shape-3 {
+  width: 200px;
+  height: 200px;
+  top: 40%;
+  left: 45%;
+  animation-delay: 5s;
+  opacity: 0.04;
+}
+
+@keyframes floatShape {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50%       { transform: translateY(-20px) scale(1.03); }
+}
+
+/* Hero badge */
+.hero-badge {
+  background: rgba(255, 193, 7, 0.18);
+  border: 1px solid rgba(255, 193, 7, 0.4);
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 30px;
+  letter-spacing: 0.5px;
+}
+
+.hero-title {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1.2;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.hero-subtitle {
+  font-size: 1.08rem;
+  color: rgba(255,255,255,0.8);
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+/* Trust badges under hero */
+.trust-item span {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* Hero card (right column) */
+.hero-card {
+  background: #fff;
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-lg);
+  width: 320px;
+  animation: heroCardFloat 4s ease-in-out infinite;
+}
+
+@keyframes heroCardFloat {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-12px); }
+}
+
+.hero-icon-wrap {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--primary), #1a56cc);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  font-size: 2.4rem;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(13, 59, 142, 0.4);
+}
+
+.stat-number {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+/* ─── SERVICE CARDS ─────────────────────────────────────── */
+.service-card {
+  background: #fff;
+  border-radius: var(--card-radius);
+  padding: 0;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  cursor: default;
+  overflow: hidden;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--primary);
+}
+
+.service-card-emergency {
+  border-color: #ffd0d0;
+}
+
+.service-card-emergency:hover {
+  border-color: #dc3545;
+}
+
+/* Service card image banner */
+.service-img-wrap {
+  position: relative;
+  height: 185px;
+  overflow: hidden;
+  background: var(--primary-light);
+}
+
+.service-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s ease;
+}
+
+.service-card:hover .service-img-wrap img {
+  transform: scale(1.07);
+}
+
+.service-img-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.05) 0%, rgba(13,59,142,0.45) 100%);
+}
+
+.overlay-danger {
+  background: linear-gradient(to bottom, rgba(0,0,0,0.05) 0%, rgba(180,28,28,0.45) 100%);
+}
+
+/* Floating icon badge at bottom of image */
+.service-icon-badge {
+  position: absolute;
+  bottom: -20px;
+  left: 22px;
+  width: 50px;
+  height: 50px;
+  border-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  border: 2px solid #fff;
+  z-index: 2;
+}
+
+/* Service card text body */
+.service-body {
+  padding: 34px 22px 22px;
+}
+
+/* Legacy icon wrap kept for other uses */
+.service-icon-wrap {
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+}
+
+.service-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text-dark);
+  margin-bottom: 10px;
+}
+
+.service-desc {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  transition: gap var(--transition), color var(--transition);
+  gap: 4px;
+}
+
+.service-link:hover {
+  color: var(--accent-dark);
+  gap: 8px;
+}
+
+/* ─── WHY CHOOSE US ─────────────────────────────────────── */
+.why-section {
+  background: #fff;
+}
+
+.why-icon-wrap {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+}
+
+.why-highlight-card {
+  background: linear-gradient(135deg, var(--dark-navy), var(--primary));
+  color: #fff;
+}
+
+.highlight-stat {
+  padding: 16px 0;
+}
+
+.highlight-number {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.highlight-label {
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.6);
+  font-weight: 500;
+}
+
+/* ─── ELECTRICIAN CARDS ──────────────────────────────────── */
+.electrician-card {
+  background: #fff;
+  border-radius: var(--card-radius);
+  padding: 36px 28px 28px;
+  box-shadow: var(--shadow-sm);
+  border: 2px solid var(--border-light);
+  position: relative;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.electrician-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+}
+
+.electrician-card.featured {
+  border-color: var(--accent);
+  box-shadow: 0 8px 35px rgba(255, 193, 7, 0.2);
+}
+
+.featured-label {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: var(--accent);
+  color: var(--dark-navy);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.electrician-avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3.2rem;
+  color: var(--primary);
+  border: 3px solid var(--border-light);
+  overflow: hidden;
+  background: var(--primary-light);
+}
+
+.electrician-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+}
+
+.electrician-card.featured .electrician-avatar {
+  background: linear-gradient(135deg, #fff8e1, #ffe082);
+  border-color: var(--accent);
+  color: var(--accent-dark);
+}
+
+.electrician-badge {
+  display: inline-block;
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-warning {
+  background: #fff8e1 !important;
+  color: var(--accent-dark) !important;
+}
+
+.badge-success {
+  background: #e6f9f0 !important;
+  color: #0b6e4f !important;
+}
+
+.badge-purple {
+  background: #f0e6ff !important;
+  color: #7c3aed !important;
+}
+
+.badge-danger {
+  background: #ffeaea !important;
+  color: #c0392b !important;
+}
+
+.electrician-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.electrician-spec {
+  color: var(--text-muted);
+}
+
+.electrician-bio {
+  line-height: 1.65;
+}
+
+/* ─── CONTACT SECTION ──────────────────────────────────── */
+.contact-section {
+  background: linear-gradient(135deg, var(--dark-navy) 0%, var(--primary) 100%);
+}
+
+.contact-info-card {
+  background: #fff;
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow-lg);
+}
+
+.contact-detail-icon {
+  width: 46px;
+  height: 46px;
+  min-width: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.map-container {
+  min-height: 380px;
+  box-shadow: var(--shadow-lg);
+  border: 3px solid rgba(255,255,255,0.15);
+}
+
+.map-container iframe {
+  display: block;
+}
+
+/* ─── FOOTER ────────────────────────────────────────────── */
+.gm-footer {
+  background-color: #060f26;
+}
+
+.footer-heading {
+  color: rgba(255,255,255,0.9);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-links {
+  margin: 0;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: rgba(255,255,255,0.55);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: color var(--transition), padding-left var(--transition);
+  display: inline-block;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+  padding-left: 4px;
+}
+
+.footer-social-btn {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: background var(--transition), color var(--transition), transform var(--transition);
+}
+
+.footer-social-btn:hover {
+  background: var(--accent);
+  color: var(--dark-navy);
+  transform: translateY(-3px);
+}
+
+.footer-social-btn.whatsapp:hover {
+  background: var(--success);
+  color: #fff;
+}
+
+.footer-divider {
+  border-color: rgba(255,255,255,0.1);
+}
+
+/* ─── FLOATING ACTION BUTTONS (FABs) ──────────────────── */
+
+/* Shared FAB base */
+.fab-call,
+.fab-whatsapp,
+.fab-top {
+  position: fixed;
+  z-index: 9999;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform var(--transition), box-shadow var(--transition);
+  border: none;
+  outline: none;
+}
+
+/* FAB Call – blue, bottom-right offset */
+.fab-call {
+  bottom: 160px;
+  right: 24px;
+  background: var(--primary);
+  color: #fff;
+  animation: fabPulse 2.5s ease-in-out infinite;
+}
+
+/* FAB WhatsApp – green */
+.fab-whatsapp {
+  bottom: 92px;
+  right: 24px;
+  background: #25d366;
+  color: #fff;
+  animation: fabPulse 2.5s ease-in-out infinite 0.8s;
+}
+
+/* Back to top */
+.fab-top {
+  bottom: 24px;
+  right: 24px;
+  background: var(--accent);
+  color: var(--dark-navy);
+  font-size: 1rem;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition), transform var(--transition);
+}
+
+.fab-top.visible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* Hover effects */
+.fab-call:hover,
+.fab-whatsapp:hover,
+.fab-top:hover {
+  transform: scale(1.12);
+  box-shadow: 0 10px 28px rgba(0,0,0,0.3);
+}
+
+/* Tooltip labels on FABs */
+.fab-tooltip {
+  position: absolute;
+  right: 68px;
+  white-space: nowrap;
+  background: rgba(0,0,0,0.75);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 6px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(8px);
+  transition: opacity var(--transition), transform var(--transition);
+  font-family: 'Poppins', sans-serif;
+}
+
+.fab-call:hover .fab-tooltip,
+.fab-whatsapp:hover .fab-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* FAB pulse ring animation */
+@keyframes fabPulse {
+  0%   { box-shadow: 0 0 0 0px rgba(13,59,142,0.5); }
+  50%  { box-shadow: 0 0 0 10px rgba(13,59,142,0); }
+  100% { box-shadow: 0 0 0 0px rgba(13,59,142,0); }
+}
+
+.fab-whatsapp {
+  animation-name: fabPulseGreen;
+}
+
+@keyframes fabPulseGreen {
+  0%   { box-shadow: 0 0 0 0px rgba(37,211,102,0.5); }
+  50%  { box-shadow: 0 0 0 10px rgba(37,211,102,0); }
+  100% { box-shadow: 0 0 0 0px rgba(37,211,102,0); }
+}
+
+/* ─── Bootstrap Button Overrides ─────────────────────────── */
+.btn-primary {
+  background-color: var(--primary) !important;
+  border-color: var(--primary) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--primary-dark) !important;
+  border-color: var(--primary-dark) !important;
+}
+
+.btn-warning {
+  background-color: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: var(--dark-navy) !important;
+}
+
+.btn-warning:hover,
+.btn-warning:focus {
+  background-color: var(--accent-dark) !important;
+  border-color: var(--accent-dark) !important;
+}
+
+/* ─── Section Background Alternation ────────────────────── */
+#services,
+#electricians {
+  background-color: var(--bg-light);
+}
+
+/* ─── Animations – Fade-in-up on scroll ──────────────────── */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ─── Responsive Tweaks ──────────────────────────────────── */
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+    padding: 100px 0 70px;
+  }
+
+  .hero-title {
+    font-size: clamp(1.8rem, 6vw, 2.5rem);
+  }
+
+  .section-pad {
+    padding: 70px 0;
+  }
+
+  .why-highlight-card {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .section-pad {
+    padding: 60px 0;
+  }
+
+  .hero-section {
+    padding: 90px 0 60px;
+  }
+
+  .hero-trust {
+    gap: 16px !important;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .fab-call  { bottom: 154px; right: 16px; }
+  .fab-whatsapp { bottom: 88px; right: 16px; }
+  .fab-top   { bottom: 20px; right: 16px; }
+
+  .contact-section .section-title {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .service-card {
+    padding: 24px 20px;
+  }
+
+  .electrician-card {
+    padding: 28px 20px 22px;
+  }
+}
