@@ -25,7 +25,11 @@
 
       <!-- Logo -->
       <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
-        <span class="brand-bolt"><i class="bi bi-lightning-charge-fill"></i></span>
+        <img src="logo.png" alt="GM Taj Electricians Logo" class="navbar-logo"
+             onerror="this.style.display='none'; document.getElementById('navBolt').style.display='flex';" />
+        <span class="brand-bolt" id="navBolt" style="display:none;">
+          <i class="bi bi-lightning-charge-fill"></i>
+        </span>
         <span class="brand-text">GM Taj <span class="text-warning">Electricians</span></span>
       </a>
 
@@ -42,7 +46,6 @@
         <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-lg-1">
           <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
-          <li class="nav-item"><a class="nav-link" href="#electricians">Electricians</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
         <!-- CTA in navbar -->
@@ -116,7 +119,7 @@
               <i class="bi bi-lightning-charge-fill"></i>
             </div>
             <h5 class="fw-bold text-dark mb-1">GM Taj Electricians</h5>
-            <p class="text-muted small mb-1">Kadiri &bull; Since 2004</p>
+            <p class="text-muted small mb-1">Kadiri &bull; Since 1985</p>
             <p class="text-muted small mb-3"><i class="bi bi-person-fill text-primary me-1"></i>Owner: <strong>KS Hidayath</strong></p>
             <div class="hero-stats d-flex justify-content-around">
               <div>
@@ -125,7 +128,7 @@
               </div>
               <div class="vr"></div>
               <div>
-                <div class="stat-number">22+</div>
+                <div class="stat-number">30+</div>
                 <div class="stat-label">Years Exp.</div>
               </div>
               <div class="vr"></div>
@@ -164,7 +167,7 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&h=200&fit=crop&auto=format&q=75"
+              <img src="Home Electrical Wiring.png"
                    alt="Home Electrical Wiring" loading="lazy" />
               <div class="service-img-overlay"></div>
               <div class="service-icon-badge bg-primary-soft">
@@ -187,7 +190,7 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&h=200&fit=crop&auto=format&q=75"
+              <img src="Fan & Light Installation.png"
                    alt="Fan and Light Installation" loading="lazy" />
               <div class="service-img-overlay"></div>
               <div class="service-icon-badge bg-warning-soft">
@@ -210,7 +213,7 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=600&h=200&fit=crop&auto=format&q=75"
+              <img src="Switchboard Repair.png"
                    alt="Switchboard Repair" loading="lazy" />
               <div class="service-img-overlay"></div>
               <div class="service-icon-badge bg-success-soft">
@@ -233,8 +236,8 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=600&h=200&fit=crop&auto=format&q=75"
-                   alt="AC Wiring" loading="lazy" />
+              <img src="AC Wiring and Installastion.png"
+                   alt="AC Wiring and Installation" loading="lazy" />
               <div class="service-img-overlay"></div>
               <div class="service-icon-badge bg-info-soft">
                 <i class="bi bi-wind text-info"></i>
@@ -256,7 +259,7 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1616699002805-0741e1e4a9c5?w=600&h=200&fit=crop&auto=format&q=75"
+              <img src="Inverter Installation.png"
                    alt="Inverter Installation" loading="lazy" />
               <div class="service-img-overlay"></div>
               <div class="service-icon-badge bg-purple-soft">
@@ -279,7 +282,7 @@
         <div class="col-sm-6 col-lg-4">
           <div class="service-card h-100 service-card-emergency">
             <div class="service-img-wrap">
-              <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=200&fit=crop&auto=format&q=75"
+              <img src="Emergency Electrical Repair.png"
                    alt="Emergency Electrical Repair" loading="lazy" />
               <div class="service-img-overlay overlay-danger"></div>
               <div class="service-icon-badge bg-danger-soft">
@@ -293,6 +296,52 @@
               </p>
               <a href="tel:+919949727953" class="service-link text-danger">
                 Emergency Call <i class="bi bi-telephone-fill ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 7: Motor Mechanic & Installation -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="service-card h-100">
+            <div class="service-img-wrap">
+              <img src="Motor Repair & Maintenance.png"
+                   alt="Motor Mechanic and Installation" loading="lazy" />
+              <div class="service-img-overlay"></div>
+              <div class="service-icon-badge bg-warning-soft">
+                <i class="bi bi-gear-wide-connected text-warning"></i>
+              </div>
+            </div>
+            <div class="service-body">
+              <h5 class="service-title">Motor Mechanic &amp; Installation</h5>
+              <p class="service-desc">
+                Water pump motor installation, repair, and rewinding for domestic, agricultural, and commercial use.
+              </p>
+              <a href="tel:+919949727953" class="service-link">
+                Call for Service <i class="bi bi-arrow-right-circle-fill ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 8: Plumbing -->
+        <div class="col-sm-6 col-lg-4">
+          <div class="service-card h-100">
+            <div class="service-img-wrap">
+              <img src="Plumbing service .png"
+                   alt="Plumbing Services" loading="lazy" />
+              <div class="service-img-overlay"></div>
+              <div class="service-icon-badge bg-info-soft">
+                <i class="bi bi-droplet-fill text-info"></i>
+              </div>
+            </div>
+            <div class="service-body">
+              <h5 class="service-title">Plumbing Services</h5>
+              <p class="service-desc">
+                Pipe fitting, tap replacement, water tank connections, drainage repair, and general plumbing work.
+              </p>
+              <a href="tel:+919949727953" class="service-link">
+                Call for Service <i class="bi bi-arrow-right-circle-fill ms-1"></i>
               </a>
             </div>
           </div>
@@ -322,7 +371,7 @@
               </div>
               <div>
                 <h6 class="fw-bold mb-1">Experienced Electricians</h6>
-                <p class="text-muted mb-0 small">Our team has over 22 years of hands-on experience in all types of electrical work across Kadiri and surrounding areas.</p>
+                <p class="text-muted mb-0 small">Our team has over 30+ years of hands-on experience in all types of electrical work across Kadiri and surrounding areas.</p>
               </div>
             </div>
 
@@ -380,7 +429,7 @@
               </div>
               <div class="col-6">
                 <div class="highlight-stat">
-                  <div class="highlight-number"><i class="bi bi-award-fill text-warning"></i> 22+</div>
+                  <div class="highlight-number"><i class="bi bi-award-fill text-warning"></i> 30+</div>
                   <div class="highlight-label">Years Experience</div>
                 </div>
               </div>
@@ -395,160 +444,6 @@
         </div>
 
       </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       OUR ELECTRICIANS SECTION
-  ============================================================ -->
-  <section id="electricians" class="section-pad bg-light">
-    <div class="container">
-
-      <!-- Section Header -->
-      <div class="section-header text-center mb-5">
-        <span class="section-tag">Our Team</span>
-        <h2 class="section-title">Meet Our <span class="text-primary">Electricians</span></h2>
-        <p class="section-subtitle">Skilled, certified, and always ready to help you with any electrical work.</p>
-      </div>
-
-      <!-- Electrician Cards -->
-      <div class="row g-4 justify-content-center">
-
-        <!-- Electrician 1 – Ramesh -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100">
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Ramesh&background=0d3b8e&color=fff&size=200&bold=true&rounded=true"
-                   alt="Ramesh – Senior Electrician" />
-            </div>
-            <div class="electrician-badge">Senior Electrician</div>
-            <h5 class="electrician-name mt-2 mb-1">Ramesh</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-primary me-1"></i>
-              22+ Years Experience &bull; General &amp; Residential Wiring
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Specialises in full home wiring, switchboard upgrades, and safety inspections across Kadiri.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-primary w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-        <!-- Electrician 2 – Kareem (Featured) -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100 featured">
-            <div class="featured-label">Popular Choice</div>
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Kareem&background=e6a800&color=fff&size=200&bold=true&rounded=true"
-                   alt="Kareem – AC Wiring Specialist" />
-            </div>
-            <div class="electrician-badge badge-warning">AC Wiring Specialist</div>
-            <h5 class="electrician-name mt-2 mb-1">Kareem</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-warning me-1"></i>
-              AC Wiring &bull; Split &amp; Window AC Connections
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Expert in AC dedicated wiring, outdoor unit earthing, and power stability for cooling systems.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-warning w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-        <!-- Electrician 3 – Sadiq -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100">
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Sadiq&background=1a56cc&color=fff&size=200&bold=true&rounded=true"
-                   alt="Sadiq – Residential Electrician" />
-            </div>
-            <div class="electrician-badge">Residential Electrician</div>
-            <h5 class="electrician-name mt-2 mb-1">Sadiq</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-primary me-1"></i>
-              Fan &amp; Light Fittings &bull; Inverter Setup
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Handles all residential electrical needs — from fan installation to inverter and UPS setup.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-primary w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-        <!-- Electrician 4 – Suresh -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100">
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Suresh&background=0b6e4f&color=fff&size=200&bold=true&rounded=true"
-                   alt="Suresh – Wiring Technician" />
-            </div>
-            <div class="electrician-badge badge-success">Wiring Technician</div>
-            <h5 class="electrician-name mt-2 mb-1">Suresh</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-success me-1"></i>
-              New Construction Wiring &bull; Cable Management
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Expert in new building wiring, conduit laying, and neat cable routing for homes and shops.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-primary w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-        <!-- Electrician 5 – Imran -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100">
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Imran&background=7c3aed&color=fff&size=200&bold=true&rounded=true"
-                   alt="Imran – Panel & MCB Specialist" />
-            </div>
-            <div class="electrician-badge badge-purple">Panel &amp; MCB Specialist</div>
-            <h5 class="electrician-name mt-2 mb-1">Imran</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-purple me-1"></i>
-              MCB &bull; Distribution Boards &bull; Earthing
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Specialises in MCB box installation, distribution panel wiring, and earthing solutions.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-primary w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-        <!-- Electrician 6 – Raju -->
-        <div class="col-md-6 col-lg-4">
-          <div class="electrician-card text-center h-100">
-            <div class="electrician-avatar mx-auto mb-3">
-              <img src="https://ui-avatars.com/api/?name=Raju&background=c0392b&color=fff&size=200&bold=true&rounded=true"
-                   alt="Raju – Commercial Electrician" />
-            </div>
-            <div class="electrician-badge badge-danger">Commercial Electrician</div>
-            <h5 class="electrician-name mt-2 mb-1">Raju</h5>
-            <p class="electrician-spec text-muted small mb-3">
-              <i class="bi bi-patch-check-fill text-danger me-1"></i>
-              Shops &bull; Offices &bull; Industrial Wiring
-            </p>
-            <p class="electrician-bio text-muted small mb-4">
-              Handles commercial and industrial electrical projects including shops, offices, and factories.
-            </p>
-            <a href="tel:+919949727953" class="btn btn-primary w-100 fw-semibold">
-              <i class="bi bi-telephone-fill me-2"></i>Call Electrician
-            </a>
-          </div>
-        </div>
-
-      </div><!-- /row -->
     </div>
   </section>
 
@@ -676,8 +571,8 @@
             <i class="bi bi-person-fill text-warning me-1"></i>Owner: <span class="text-white fw-semibold">KS Hidayath</span>
           </p>
           <p class="text-white-50 small mb-3">
-            Serving Kadiri and surrounding areas with professional electrical services since 2004.
-            Over 22 years of trusted experience. Available 24/7 for emergency repairs.
+            Serving Kadiri and surrounding areas with professional electrical services since 1985.
+            Over 30+ years of trusted experience. Available 24/7 for emergency repairs.
           </p>
           <div class="d-flex gap-3">
             <a href="tel:+919949727953" class="footer-social-btn" aria-label="Call us">
@@ -696,7 +591,6 @@
           <ul class="list-unstyled footer-links">
             <li><a href="#home"><i class="bi bi-chevron-right me-1"></i>Home</a></li>
             <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Services</a></li>
-            <li><a href="#electricians"><i class="bi bi-chevron-right me-1"></i>Electricians</a></li>
             <li><a href="#contact"><i class="bi bi-chevron-right me-1"></i>Contact</a></li>
           </ul>
         </div>
@@ -707,9 +601,12 @@
           <ul class="list-unstyled footer-links">
             <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Home Wiring</a></li>
             <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Fan &amp; Light Installation</a></li>
-            <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>AC Wiring</a></li>
+            <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>AC Installation & Wiring</a></li>
+            <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Plumbing Services</a></li>
+            <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Motor Installation & Repair</a></li>
             <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Inverter Setup</a></li>
             <li><a href="#services"><i class="bi bi-chevron-right me-1"></i>Emergency Repair</a></li>
+
           </ul>
         </div>
 
@@ -720,7 +617,7 @@
       <div class="row align-items-center">
         <div class="col-md-6 text-center text-md-start">
           <p class="text-white-50 small mb-0">
-            &copy; 2026 GM Taj Electricians. All rights reserved.
+            &copy; 2026 GM Taj Electricians. All rights reserved. Developed by Shabaz Khan.
           </p>
         </div>
         <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">

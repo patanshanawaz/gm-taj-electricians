@@ -119,6 +119,13 @@ body {
   background-color: var(--primary-dark);
 }
 
+.navbar-logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
 .brand-bolt {
   display: flex;
   align-items: center;
